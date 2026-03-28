@@ -16,7 +16,7 @@ def get_book_text(path):
 #Main class
 def main():
 
-    
+    #Safe guard to ensure the file path is passed as argument when running the script
     if len(sys.argv) < 2:
         print('Usage: python3 main.py <path_to_book>')
         sys.exit(1)
